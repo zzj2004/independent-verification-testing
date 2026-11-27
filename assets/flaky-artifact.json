@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "kind": "flaky",
+  "executions": 0,
+  "flaky": 0,
+  "evidence_ids": [],
+  "notes": "完整模式至少两次执行和两个不同运行证据；所有重跑均保留。"
+}

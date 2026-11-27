@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "min_requirement_traceability": 1.0,
+  "min_risk_coverage": 0.9,
+  "min_strong_assertion_ratio": 0.9,
+  "min_mutation_score": 0.8,
+  "min_effective_coverage": 0.8,
+  "max_flaky_rate": 0.01,
+  "max_invalid_test_rate": 0.0,
+  "min_score": 80.0,
+  "require_mutation_in_full_mode": true,
+  "require_coverage_in_full_mode": true,
+  "require_flaky_check_in_full_mode": true
+}

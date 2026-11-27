@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "kind": "mutation",
+  "killed": 0,
+  "survived": 0,
+  "source_artifact_ids": ["ART-RUN-001-1"],
+  "adapter": {
+    "name": "ivt.mutation-ledger-v1",
+    "version": "1.0"
+  },
+  "equivalent_mutants": [],
+  "notes": "原始 ledger 含 tool/tool_version/mutants；killed 和 survived 从 mutants 状态重算。其他适配器需人工复核。"
+}

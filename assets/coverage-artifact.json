@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "kind": "coverage",
+  "effective": 0.0,
+  "source_artifact_ids": ["ART-RUN-001-1"],
+  "adapter": {
+    "name": "ivt.coveragepy-json-v1",
+    "version": "1.0"
+  },
+  "excluded_invalid_test_contributions": [],
+  "notes": "内置适配器要求原始 coverage.py JSON 含 meta.version 和 totals.percent_covered；其他适配器需人工复核。"
+}

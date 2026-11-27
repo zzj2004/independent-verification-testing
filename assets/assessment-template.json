@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "analyst_role": "audit-agent",
+  "roles": {
+    "design_agent": "",
+    "execution_agent": "",
+    "audit_agent": "",
+    "red_team_agent": "",
+    "adjudicator_agent": "",
+    "separate_contexts": false
+  },
+  "verification_run_ids": [],
+  "requirements": [],
+  "risks": [],
+  "assertions": {
+    "total": 0,
+    "strong": 0,
+    "evidence_ids": [],
+    "artifact_ids": []
+  },
+  "mutation": {
+    "applicable": false,
+    "killed": 0,
+    "survived": 0,
+    "evidence_ids": [],
+    "artifact_ids": []
+  },
+  "coverage": {
+    "applicable": false,
+    "effective": null,
+    "evidence_ids": [],
+    "artifact_ids": []
+  },
+  "flaky": {
+    "executions": 0,
+    "flaky": 0,
+    "evidence_ids": [],
+    "artifact_ids": []
+  },
+  "tests": {
+    "total": 0,
+    "invalid": 0,
+    "evidence_ids": [],
+    "artifact_ids": []
+  },
+  "defects": [],
+  "self_deception_signals": [],
+  "run_dispositions": [],
+  "baseline_reviews": [],
+  "residual_risks": [],
+  "threshold_changes": [],
+  "human_review": {
+    "required": true,
+    "reasons": ["模板尚未由独立审计角色完成"]
+  },
+  "conditional_conditions": [],
+  "notes": "数值必须与已登记的规范化产物一致；未知不得填估计值。"
+}

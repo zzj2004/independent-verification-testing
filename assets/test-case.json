@@ -1,0 +1,31 @@
+{
+  "case_id": "CASE-001",
+  "requirement_ids": ["REQ-001"],
+  "risk_ids": ["RISK-001"],
+  "title": "用一句话说明被验证行为",
+  "level": "unit",
+  "preconditions": ["事实性前置条件"],
+  "input": {
+    "normal": "正常输入",
+    "boundary": "边界输入",
+    "invalid": "非法输入"
+  },
+  "steps": ["可复现步骤"],
+  "strong_assertions": [
+    "精确结果与关键字段",
+    "状态及副作用",
+    "不应发生的负向行为"
+  ],
+  "mock_boundaries": [
+    "仅外部不可控依赖及契约理由"
+  ],
+  "effectiveness_check": {
+    "method": "mutation",
+    "operator_or_fault": "条件反转或授权故障",
+    "expected_detection": "已知坏实现上失败，正确实现上通过"
+  },
+  "execution": {
+    "evidence_id": "RUN-001",
+    "expected_exit_code": 0
+  }
+}
