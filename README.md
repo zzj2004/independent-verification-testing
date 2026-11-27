@@ -2,6 +2,23 @@
 
 独立验证测试（Independent Verification Testing，IVT）Skill。用于在代码变更后分离测试设计、执行、审计、红队和裁决角色，冻结源码与测试基线，采集可复核证据，并通过质量门禁给出 `PASS`、`CONDITIONAL_PASS`、`BLOCK` 或 `HUMAN_REVIEW`。
 
+## 最小验证
+
+本项目没有第三方 Python 依赖，不需要 `pip install`。克隆仓库后直接运行：
+
+```bash
+python scripts/test_ivt.py
+```
+
+预期输出：
+
+```text
+Ran 22 tests
+OK
+```
+
+GitHub Actions 会在 Python 3.10 和 3.12 上重复执行该命令。
+
 ## 解决什么问题
 
 普通“AI 自己写代码、自己跑测试、自己说通过”的流程，容易出现以下问题：
@@ -35,6 +52,8 @@
 independent-verification-testing/
 ├── SKILL.md
 ├── README.md
+├── LICENSE
+├── .github/workflows/test.yml
 ├── references/
 │   ├── roles-and-permissions.md
 │   ├── workflow.md
@@ -285,4 +304,4 @@ scripts/
 
 ## 许可证
 
-当前仓库未附独立许可证文件。对外开源或商业使用前，请由仓库所有者补充明确的许可证。
+本项目采用 [MIT License](LICENSE)。
